@@ -1,23 +1,26 @@
-CIS 120 / WEEK 12 / WINDY CITY EVENTS
+CIS 120 / SPRING 2027 / WEEK 12 / WINDY CITY EVENTS
 
-Prepare the door list
+Audit the figures
 
-Use the desk filters to find the pending Food booking. Identify the guest and the registration.
+The sample workbook shows $1,850 against $2,000. Correct the pitch and reserve before handoff.
 
-Bookings (ID, GuestID, Session, Status)
-101 21 Design Confirmed
-102 22 Food Pending
-103 21 Food Confirmed
-104 23 Design Pending
+Review sample
+Workbook total $1,850. Limit $2,000.
+Proposal total $1,850.
+Pitch total $1,805. Reserve $195.
+Find and correct both errors.
 
-List matching IDs
-Confirmed: ___
-Pending AND Food: ___
-Pending OR Food: ___
-How many people have confirmed bookings? ___
-Which object would you print? ___
+My business: ___
+Audience and decision: ___
+Budget total: ___
+Proposal total: ___
+Pitch total: ___
+Opening date across files: ___
+Invitation time zone: ___
+Folder and editor: ___
+Submission receipt: ___
 
 Further practice
-Predict which IDs match Pending OR Food. Count a row only once if it meets both conditions.
+Ask a reader to identify the decision and deadline using only your final slide.
 
 Optional practice only. Follow the course module for the graded task.

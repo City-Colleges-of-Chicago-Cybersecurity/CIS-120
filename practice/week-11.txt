@@ -1,23 +1,21 @@
-CIS 120 / WEEK 11 / WINDY CITY EVENTS
+CIS 120 / SPRING 2027 / WEEK 11 / WINDY CITY EVENTS
 
-Trace the booking
+Assign permissions
 
-Find the Alex from Lake Foods. Match that guest to the correct booking and status.
+Decide who can change the draft, who only needs to read and who needs no access.
 
-Guests (GuestID, Name, Organization)
-21 Alex North Studio
-22 Alex Lake Foods
-23 Dee Park Labs
+Career fair operations draft, version 1
+Staff should arrive early. Maya will coordinate check-in. The fair opens at 10 am on October 18 at Lake Hall.
 
-Registrations (RegistrationID, GuestID, Session, Status)
-101 21 Design Confirmed
-102 22 Food Pending
-103 21 Food Confirmed
-104 23 Design Pending
-
-Underline each primary key and circle the foreign key. Which guest has two bookings? ___
+Review comment: Can staff enter at 9 am?
+Revision: ___
+Decision and reason: ___
+Owner: ___
+Maya permission: ___
+Sponsor permission: ___
+Version history checked: ___
 
 Further practice
-Predict what happens if staff try to add a registration for an unknown guest while referential integrity is active.
+Draft a handoff message that explains how to find the approved copy and who handles changes.
 
 Optional practice only. Follow the course module for the graded task.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430">
+<defs>
+<pattern id="w" width="13" height="16" patternUnits="userSpaceOnUse"><path fill="#92bec3" d="M3 2h5v9H3z"/></pattern>
+<pattern id="s" width="9" height="10" patternUnits="userSpaceOnUse"><path stroke="#164059" stroke-width="4" d="M3 0v10"/></pattern>
+<g id="tree"><circle fill="#16766f" cy="-23" r="19"/><path stroke="#103149" stroke-width="3" d="M0 0v-30m0 16-8-9"/></g>
+<g id="bird" fill="none" stroke="#103149" stroke-width="3"><path d="M0 0q11 0 15 8Q20 0 30 0"/></g>
+</defs>
+<circle cx="369" cy="195" r="164" fill="#ff713e"/>
+<path fill="#ffbd71" d="M218 132h302l3 6H215zm-9 27h320l1 8H207zm-4 29h328v11H205zm1 32h325l-3 14H210z"/>
+<g fill="#fff"><path d="M85 121h172q-3-15-32-13-22-41-55-4-23-9-31 9zM425 98h169q-12-10-35-11-15-33-48-7-28-5-35 10z"/></g>
+<use href="#bird" x="129" y="62"/><use href="#bird" x="171" y="79"/><use href="#bird" x="557" y="143"/>
+<path fill="#86bdbe" d="M50 322v-56h34v-31h34v27h31v-77h42v90h45v-82h70v49h36v-82h19v-16h18v100h64v-55h37v83h66v-52h28v59h35v43z"/>
+<g fill="#103149">
+<path d="M178 325V161h23v-48h18V87h43v53h15v54h16v131z"/>
+<path stroke="#103149" stroke-width="4" d="M225 90V17m31 73V26"/>
+<path fill="url(#w)" d="M186 313V169h22v-48h17V96h30v52h15v58h16v107z"/>
+<path d="M410 320l14-195h48l16 195z"/><path stroke="#103149" stroke-width="3" d="M430 125V66m35 59V72"/>
+<path fill="none" stroke="#87babd" stroke-width="4" d="M430 133l39 57-48 56 57 62m-14-175-39 57 50 56-59 62"/>
+<path d="M76 321v-39h32v-75h53v114zm208 0V218h48v103zm49 0v-82h58v82zm164 0V200h30v-18h10v18h9v121zm62 0v-67h28v67z"/>
+</g>
+<path fill="url(#s)" d="M113 214h42v92h-42zm392-7h34v100h-34z" style="fill:url(#w)"/>
+<path fill="#ffae62" d="M300 311V219h30v92zm46 0v-63h37v63z"/><path fill="url(#s)" d="M300 311V219h30v92zm46 0v-63h37v63z"/>
+<use href="#tree" x="68" y="320"/><use href="#tree" x="103" y="320"/><use href="#tree" x="157" y="320"/><use href="#tree" x="275" y="320"/><use href="#tree" x="399" y="320"/><use href="#tree" x="492" y="320"/><use href="#tree" x="553" y="320"/><use href="#tree" x="592" y="320"/>
+<path fill="#103149" d="M27 315h592v8H27z"/><path fill="#40a9b1" d="M19 323h608l-52 10 33 7-178 6 116 6-84 7H82l67-8-104-7 55-9zM135 370h370l-109 8 36 6H225l24-6zM267 396h109l-66 6z"/>
+<path stroke="#fff6df" stroke-width="4" d="M134 334h116m-59 11h112m-20 7h69m47-20h126m-173 41h36"/>
+<path fill="#fff" d="M378 354l60-88v88zm67 0v-66l33 66z"/><path fill="#103149" d="M371 358h115l-17 13h-82z"/>
+</svg>

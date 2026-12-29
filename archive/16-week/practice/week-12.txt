@@ -1,0 +1,23 @@
+CIS 120 / WEEK 12 / WINDY CITY EVENTS
+
+Prepare the door list
+
+Use the desk filters to find the pending Food booking. Identify the guest and the registration.
+
+Bookings (ID, GuestID, Session, Status)
+101 21 Design Confirmed
+102 22 Food Pending
+103 21 Food Confirmed
+104 23 Design Pending
+
+List matching IDs
+Confirmed: ___
+Pending AND Food: ___
+Pending OR Food: ___
+How many people have confirmed bookings? ___
+Which object would you print? ___
+
+Further practice
+Predict which IDs match Pending OR Food. Count a row only once if it meets both conditions.
+
+Optional practice only. Follow the course module for the graded task.

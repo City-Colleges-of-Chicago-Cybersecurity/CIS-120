@@ -1,0 +1,23 @@
+CIS 120 / SPRING 2027 / WEEK 08 / WINDY CITY EVENTS
+
+Trace the booking
+
+Find the Alex from Lake Foods. Match that guest to the correct booking and status.
+
+Guests (GuestID, Name, Organization)
+21 Alex North Studio
+22 Alex Lake Foods
+23 Dee Park Labs
+
+Registrations (RegistrationID, GuestID, Session, Status)
+101 21 Design Confirmed
+102 22 Food Pending
+103 21 Food Confirmed
+104 23 Design Pending
+
+Underline each primary key and circle the foreign key. Which guest has two bookings? ___
+
+Further practice
+Predict what happens if staff try to add a registration for an unknown guest while referential integrity is active.
+
+Optional practice only. Follow the course module for the graded task.

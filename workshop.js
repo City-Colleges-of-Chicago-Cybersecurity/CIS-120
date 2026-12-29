@@ -25,9 +25,9 @@ const bookNotes={
  9:'Copy D2 down two rows. Enter the supplier in F2 and the lookup in G2. The workbook uses 100 lunches.',
  10:'Complete H2 through H4. Chart G1 through H4. Try a PivotTable separately and compare the results.'
 }
-const fileFor=n=>'week-'+num(n)+(prompts[n]?'.xlsx':'.txt')
+const fileFor=n=>'week-'+unitCode(n)+(prompts[n]?'.xlsx':'.txt')
 function downloads(n){
- const path='slides/week-'+num(n)
+ const path='slides/week-'+unitCode(n)
  return `<div class="downloads"><a download href="${path}-lecture.pptx">↓ Lecture · PPTX</a><a download href="${path}-lab.pptx">↓ Applied lab · PPTX</a><a download href="practice/${fileFor(n)}">↓ Practice · ${prompts[n]?'XLSX':'TXT'}</a></div>`
 }
 function workshop(n){
