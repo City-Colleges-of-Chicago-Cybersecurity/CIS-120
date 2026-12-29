@@ -1,0 +1,21 @@
+CIS 120 / WEEK 03 / WINDY CITY EVENTS
+
+Repair a vague closing
+
+The letter ends with “Get back to us soon.” Choose a specific deadline and response channel.
+
+Windy City Events
+[Date]
+Alex, North Studio
+
+Hi,
+We are doing an event soon. Do you want to come? We think it will be good. Get back to us soon.
+
+[Signature]
+
+Rewrite for October 18, 10 am to 2 pm Central at Lake Hall. Explain the employer benefit. Ask for a reply by October 10 to hello@example.org.
+
+Further practice
+Adapt the opening for a community organization that offers free résumé reviews.
+
+Optional practice only. Follow the course module for the graded task.

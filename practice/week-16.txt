@@ -1,0 +1,26 @@
+CIS 120 / WEEK 16 / WINDY CITY EVENTS
+
+Audit the figures
+
+The sample workbook shows $1,850 against $2,000. Correct the pitch and reserve before handoff.
+
+Review sample
+Workbook total $1,850. Limit $2,000.
+Proposal total $1,850.
+Pitch total $1,805. Reserve $195.
+Find and correct both errors.
+
+My business: ___
+Audience and decision: ___
+Budget total: ___
+Proposal total: ___
+Pitch total: ___
+Opening date across files: ___
+Invitation time zone: ___
+Folder and editor: ___
+Submission receipt: ___
+
+Further practice
+Ask a reader to identify the decision and deadline using only your final slide.
+
+Optional practice only. Follow the course module for the graded task.

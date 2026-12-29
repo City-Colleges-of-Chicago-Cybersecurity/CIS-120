@@ -1,0 +1,21 @@
+CIS 120 / WEEK 05 / WINDY CITY EVENTS
+
+Fix a mixed invitation
+
+Sam received a draft addressed to Park Labs. Reconstruct Sam’s record from the guest list.
+
+Dear [Name],
+Please represent [Organization] at Lake Hall on October 18 from 10 am to 2 pm Central. As a [Role], you can help job seekers understand your field. Please reply by October 10 to hello@example.org.
+
+Records
+Alex / North Studio / Designer
+Sam / Lake Foods / Recruiter
+Dee / Park Labs / Analyst
+
+Repair this draft before making all three copies.
+Dear Sam, please represent Park Labs as a Designer.
+
+Further practice
+Write a fallback greeting for a fourth recipient who has no contact name.
+
+Optional practice only. Follow the course module for the graded task.

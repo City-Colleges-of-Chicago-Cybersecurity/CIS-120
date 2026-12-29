@@ -1,0 +1,25 @@
+CIS 120 / WEEK 01 / WINDY CITY EVENTS
+
+Sort three files
+
+Choose the correct destination for each file in the practice list.
+
+Incoming files
+Pitch.pptx
+Budget.xlsx
+Event.txt
+
+Folder map
+Briefs/
+Budgets/
+Presentations/
+
+Instructions for a new hire
+Where to find the brief: ___
+Who can access it: ___
+How I verified it: ___
+
+Further practice
+Create a second version of the brief. Explain how a colleague can spot the newest version without opening either file.
+
+Optional practice only. Follow the course module for the graded task.
