@@ -1,0 +1,21 @@
+CIS 120 / SPRING 2027 / WEEK 08A / WINDY CITY EVENTS
+
+Assign permissions
+
+Decide who can change the draft, who only needs to read and who needs no access.
+
+Career fair operations draft, version 1
+Staff should arrive early. Maya will coordinate check-in. The fair opens at 10 am on October 18 at Lake Hall.
+
+Review comment: Can staff enter at 9 am?
+Revision: ___
+Decision and reason: ___
+Owner: ___
+Maya permission: ___
+Sponsor permission: ___
+Version history checked: ___
+
+Further practice
+Draft a handoff message that explains how to find the approved copy and who handles changes.
+
+Optional practice only. Follow the course module for the graded task.
