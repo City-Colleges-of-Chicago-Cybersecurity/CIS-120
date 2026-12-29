@@ -1,0 +1,23 @@
+CIS 120 / SPRING 2027 / WEEK 01B / WINDY CITY EVENTS
+
+A scheduling conflict
+
+Jo now has a conflict on October 3. Rebuild the invitation using the backup slot.
+
+From Jo
+I am booked on October 3. October 4 at 9 am Central works for me. Can you send an updated plan for the half-hour meeting?
+
+Subject: ___
+Greeting: ___
+Revised plan: ___
+Reply requested by: ___
+
+Calendar draft
+Date: ___  Start: ___  End: ___  Zone: ___
+Place: ___
+Decisions to make: ___
+
+Further practice
+Rewrite the request for a sponsor who only needs a summary after the meeting.
+
+Optional practice only. Follow the course module for the graded task.

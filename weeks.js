@@ -4,7 +4,7 @@ const schedule = [
       1,
       2
     ],
-    "dates": "Feb 8–14",
+    "dates": "Mar 8–14",
     "app": "OneDrive & Outlook",
     "name": "Join the events team",
     "submit": "Submit one DOCX with your onboarding note and cropped folder screenshot, followed by the unsent email and calendar draft. Use the original October 3 slot."
@@ -14,102 +14,70 @@ const schedule = [
       3,
       5
     ],
-    "dates": "Feb 15–21",
+    "dates": "Mar 15–21",
     "app": "Word",
     "name": "Invite three employers",
     "submit": "Submit one DOCX containing a reusable template, three personalized letters and a risk note. Export the finished Alex letter as a one-page PDF and attach it with the DOCX."
   },
   {
     "units": [
-      4
-    ],
-    "dates": "Feb 22–28",
-    "app": "Word",
-    "name": "Design a staff guide",
-    "submit": "Upload the two-page guide as a DOCX."
-  },
-  {
-    "units": [
-      6
-    ],
-    "dates": "Mar 1–7",
-    "app": "Excel",
-    "name": "Build an event budget",
-    "submit": "Upload your XLSX with working formulas and decision."
-  },
-  {
-    "units": [
+      6,
       7
     ],
-    "dates": "Mar 8–14",
+    "dates": "Mar 29–Apr 4",
     "app": "Excel",
-    "name": "Forecast attendance",
-    "submit": "Upload the labeled XLSX set to 115 visitors with a recommendation."
+    "name": "Budget for a changing crowd",
+    "submit": "Submit two XLSX files together. Keep your original budget and decision in one. Set the forecast to 115 visitors and include a recommendation in the other."
   },
   {
     "units": [
+      4,
       8
     ],
-    "dates": "Mar 15–21",
-    "app": "Midterm",
-    "name": "Handle a last-minute change",
-    "submit": "Upload XLSX and DOCX together. Scoring covers calculations (40%), memo (30%), scheduling and email (20%) and file organization (10%)."
+    "dates": "Apr 5–11",
+    "app": "Word & Excel",
+    "name": "Midterm practical",
+    "submit": "Only Part B is graded. Submit the 110-visitor XLSX and the DOCX with a sponsor memo, email and meeting details. Keep the practice guide for yourself."
   },
   {
     "units": [
       9,
       10
     ],
-    "dates": "Mar 29–Apr 4",
+    "dates": "Apr 12–18",
     "app": "Excel",
     "name": "Compare quotes and spending",
     "submit": "Submit two XLSX files together. Include the vendor lookup and recommendation in one, and the expense summary, chart and savings idea in the other."
   },
   {
     "units": [
-      11
-    ],
-    "dates": "Apr 5–11",
-    "app": "Access",
-    "name": "Connect guests and registrations",
-    "submit": "Take the Week 8 quiz in Brightspace. No file upload, Access installation or virtual machine."
-  },
-  {
-    "units": [
+      11,
       12
     ],
-    "dates": "Apr 12–18",
-    "app": "Access",
-    "name": "Query the guest list",
-    "submit": "Take the Week 9 quiz in Brightspace. No file upload, Access installation or virtual machine."
+    "dates": "Apr 19–25",
+    "app": "Access concepts",
+    "name": "Manage registrations",
+    "submit": "After both parts, take the 16-question Week 6 quiz in Brightspace. No file upload, Access installation or virtual machine is required."
   },
   {
     "units": [
       13,
       14
     ],
-    "dates": "Apr 19–25",
+    "dates": "Apr 26–May 2",
     "app": "PowerPoint",
     "name": "Pitch and present the fair",
     "submit": "Submit the five-slide PPTX with notes plus either a recording and transcript or a complete timed narration document. No camera is required."
   },
   {
     "units": [
-      15
-    ],
-    "dates": "Apr 26–May 2",
-    "app": "Microsoft 365",
-    "name": "Hand off the project",
-    "submit": "Upload your revised DOCX and change log. No public link required."
-  },
-  {
-    "units": [
+      15,
       16
     ],
     "dates": "May 3–8",
-    "app": "Portfolio",
-    "name": "Launch your own business",
-    "submit": "Use the Final Project assignment in Brightspace. No Access file is required."
+    "app": "Microsoft 365",
+    "name": "Hand off your final project",
+    "submit": "Submit only the Part B final project in Brightspace. Include the DOCX with appendix and handoff note, budget XLSX and pitch PPTX. No public link or change log required."
   }
 ]
 const weeks = [
@@ -155,7 +123,7 @@ const weeks = [
     "Make a guide a volunteer can scan five minutes before a shift.",
     "event.txt",
     "Apply the Title style to the document title. Use Heading 1 for Setup, Check-in and Closing. Styles tell screen readers how sections are organized.|Turn setup duties into a numbered list. Use bullets for supplies and clear verbs for check-in instructions.|Insert a two-column table with Time and Task headers and three milestones. Add a footer with page numbers.|Add a second page with a privacy checklist and an escalation contact. Check heading order and contrast, then review the PDF.",
-    "Upload the two-page guide as a DOCX.",
+    "Only Part B is graded. Submit the 110-visitor XLSX and the DOCX with a sponsor memo, email and meeting details. Keep the practice guide for yourself.",
     "How should you identify a new section?",
     "Apply a heading style",
     "Increase font size alone",
@@ -179,7 +147,7 @@ const weeks = [
     "Find out whether the fair fits the $2,000 limit.",
     "costs.csv",
     "Open the CSV in Excel and save a workbook copy as XLSX to keep formulas and formatting. A cell address combines a column letter and row number.|Type Cost in E1. In E2 enter =C2*D2 to multiply quantity by rate. Fill down to E6 and inspect how the row references change.|Enter =SUM(E2:E6) in E7. Format rates and costs as currency. Bold the heading row and widen columns until every label fits.|Test a different lunch quantity. Confirm the total updates, then restore the original quantity. Write a one-sentence budget decision below the table.",
-    "Upload your XLSX with working formulas and decision.",
+    "Submit two XLSX files together. Keep your original budget and decision in one. Set the forecast to 115 visitors and include a recommendation in the other.",
     "What should E3 contain?",
     "=C3*D3",
     "=C2*D2",
@@ -191,7 +159,7 @@ const weeks = [
     "Maya expects 15 more visitors. Find the impact on lunch and map expenses.",
     "costs.csv",
     "Build the Cost column with =C2*D2 through E6. Record the original total as a value in H2. Enter 115 in H3 as your attendance assumption.|In C3 and C6 enter =$H$3. Dollar signs hold the reference fixed when you copy a formula.|In H4 calculate =SUM(E2:E6). In H5 calculate =H4-H2. Add labels in column G. Use AVERAGE and MAX below the cost column to summarize line items.|Test attendance of 100 and 115. Explain what the difference means for the $2,000 limit and suggest one adjustment.",
-    "Upload the labeled XLSX set to 115 visitors with a recommendation.",
+    "Submit two XLSX files together. Keep your original budget and decision in one. Set the forecast to 115 visitors and include a recommendation in the other.",
     "Which reference always points to H3 when copied?",
     "=$H$3",
     "=H3",
@@ -203,7 +171,7 @@ const weeks = [
     "A sponsor requests a fair for 110 people. The new spending limit is $2,100. Complete this practical independently.",
     "costs.csv",
     "Use the event brief in Resources. Update lunches and maps for the new headcount. Keep the remaining quantities unchanged.|Calculate line costs, total and remaining funds with formulas. Make the amounts and assumptions easy to identify.|Write a one-page sponsor memo in Word with the revised total, funding decision and one operational risk.|Draft an email requesting approval and a 20-minute follow-up meeting with a time zone and agenda. Include both in the memo file on a separate page.",
-    "Upload XLSX and DOCX together. Scoring covers calculations (40%), memo (30%), scheduling and email (20%) and file organization (10%).",
+    "Only Part B is graded. Submit the 110-visitor XLSX and the DOCX with a sponsor memo, email and meeting details. Keep the practice guide for yourself.",
     "Which check catches a hard-coded total?",
     "Change a quantity and watch the total",
     "Bold the total",
@@ -239,7 +207,7 @@ const weeks = [
     "Two guests share a name. How can the team keep their bookings separate? Use the practice tables below. No installation required.",
     null,
     "An Access table stores one kind of thing. A record is one row. A field is one column. Use text for names, numbers for counts and Date/Time for appointment dates.|A primary key uniquely identifies a record. GuestID distinguishes two people named Alex. A registration needs its own key because a guest can register more than once.|Registrations.GuestID is a foreign key. It points to Guests.GuestID. This one-to-many relationship lets us change a name once without rewriting every booking.|Select each guest below. Notice which registrations follow the ID. A rule called referential integrity can prevent a booking for a missing guest.",
-    "Take the Week 8 quiz in Brightspace. No file upload, Access installation or virtual machine.",
+    "After both parts, take the 16-question Week 6 quiz in Brightspace. No file upload, Access installation or virtual machine is required.",
     "Which field can repeat in Registrations?",
     "GuestID",
     "RegistrationID",
@@ -251,7 +219,7 @@ const weeks = [
     "The check-in desk needs a list of confirmed guests. Explore how Access turns stored records into useful results.",
     null,
     "A select query reads records matching criteria. Join Guests and Registrations through GuestID to display names alongside session and status.|Select Confirmed below. Compare the results with All. A filter changes the results without deleting pending records.|Add a session criterion. AND requires both conditions to match. OR would include records meeting either condition. Count bookings separately from unique guests.|An Access form helps staff enter or edit one record at a time. A report arranges results for reading or printing. Base the check-in report on the filtered query and omit private fields.",
-    "Take the Week 9 quiz in Brightspace. No file upload, Access installation or virtual machine.",
+    "After both parts, take the 16-question Week 6 quiz in Brightspace. No file upload, Access installation or virtual machine is required.",
     "Which object should staff use to enter a new registration?",
     "A form",
     "A printed report",
@@ -287,7 +255,7 @@ const weeks = [
     "Prepare an editable proposal for review without exposing private information.",
     "event.txt",
     "Save a one-page proposal in OneDrive. Include the event goal, budget limit, date and owner. Open Share and inspect view and edit permissions.|Use a restricted link for an assigned reviewer only if arranged in Brightspace. Otherwise work solo and leave the file private.|Add a comment asking for a specific change. Respond as the reviewer if working solo. Revise the document and locate the previous version in version history.|Add a change log with the request, decision and revision. Explain why a sponsor might receive view access while a teammate needs edit access.",
-    "Upload your revised DOCX and change log. No public link required.",
+    "Submit only the Part B final project in Brightspace. Include the DOCX with appendix and handoff note, budget XLSX and pitch PPTX. No public link or change log required.",
     "Which permission is appropriate for a sponsor who only reads the plan?",
     "View",
     "Edit",
@@ -299,7 +267,7 @@ const weeks = [
     "Bring your workplace skills together for a fictional organization of your choice.",
     "event.txt",
     "Open the final project brief below. Choose a business, audience and one decision you need from a sponsor.|Build the budget first. Use its figures in the proposal and presentation.|Prepare the invitation and handoff note. Verify that dates, totals and requested actions agree.|Reopen every exported file before submitting the complete package.",
-    "Use the Final Project assignment in Brightspace. No Access file is required.",
+    "Submit only the Part B final project in Brightspace. Include the DOCX with appendix and handoff note, budget XLSX and pitch PPTX. No public link or change log required.",
     "What is the strongest final check?",
     "Compare the same numbers across files",
     "Use the same font everywhere",
